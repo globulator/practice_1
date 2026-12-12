@@ -1,0 +1,105 @@
+Успешно разобрано архивов: 926, битых/ошибочных: 0
+Уникальных пользователей с логами: 787
+Архивов на пользователя: min=1, median=1, max=18, >1 архива у 59 чел.
+Пропущенные тяжёлые файлы: {'vpn_access_log.txt': 844, 'vpn_error_log.txt (>20MB)': 81, ' 2026-08-17t11.05.27.005.log (>20MB)': 1, ' 2025-11-11t07.26.02.026.log (>20MB)': 3, ' 2026-09-11t10.54.26.054.log (>20MB)': 3, 'singbox.log (>20MB)': 3}
+
+=== 1. СОСТАВ ПОЛЕЗНЫХ ФАЙЛОВ В АРХИВАХ ===
+  flutter_client_log        | файлов: 59740  | объём: 9661.48 МБ
+  peepster_logs.txt         | файлов: 1098   | объём: 252.33 МБ
+  vpn_error_log.txt         | файлов: 763    | объём: 1305.90 МБ
+  pipster-net-probe.md      | файлов: 14     | объём: 0.00 МБ
+
+=== 2. ПЛАТФОРМЫ (Os.*) В ЛОГАХ ИНЦИДЕНТОВ ===
+  android         | архивов: 872   | уникальных юзеров: 741
+  windows         | архивов: 25    | уникальных юзеров: 18
+  macOs           | архивов: 11    | уникальных юзеров: 11
+  androidTv       | архивов: 11    | уникальных юзеров: 10
+  ios             | архивов: 6     | уникальных юзеров: 6
+
+=== 3. ТОП-12 ВЕРСИЙ ПРИЛОЖЕНИЯ В ЛОГАХ ===
+  2026.9.9                  | архивов: 824
+  2026.7.16                 | архивов: 344
+  2026.8.19                 | архивов: 319
+  2026.7.7                  | архивов: 160
+  2026.6.11                 | архивов: 61
+  2026.5.14                 | архивов: 53
+  2026.6.5                  | архивов: 44
+  2026.4.15                 | архивов: 33
+  2026.6.3                  | архивов: 32
+  2026.6.25                 | архивов: 24
+  2026.3.10                 | архивов: 23
+  2026.4.29                 | архивов: 22
+
+=== 4. ОШИБКИ FLUTTER-КЛИЕНТА (*.log) ===
+Категория                    | Юзеров  | Архивов  | Всего строк 
+----------------------------------------------------------------
+http_401_unauthorized        | 745     | 882      | 316130      
+http_429_rate_limit          | 327     | 404      | 3155        
+http_5xx_server_error        | 603     | 728      | 45712       
+websocket_exception          | 301     | 374      | 20289       
+socket_or_dns_failure        | 682     | 812      | 1886153     
+tls_handshake_error          | 294     | 371      | 16759       
+timeout_exception            | 742     | 877      | 325345      
+dio_exception                | 760     | 898      | 1407737     
+subscription_or_trial_msg    | 579     | 699      | 540423      
+ads_or_reward_msg            | 775     | 911      | 100534      
+
+Топ эндпоинтов с ошибкой 401:
+  api/v3/app/info                          | 79094
+  api/v1/auth/verify                       | 60900
+  api/v1/user/profile                      | 49974
+  api/v1/auth/device/push-tokens           | 27074
+  api/v1/notifications/ws                  | 19957
+  api/v1/notifications/unread-count        | 17529
+  api/v2/app/info                          | 3734
+  api/v1/user/boost-trafic                 | 1019
+  api/v2/location/link                     | 557
+  api/v2/app/log/link                      | 214
+
+=== 5. ОШИБКИ ЯДРА XRAY (vpn_error_log.txt) ===
+Категория                        | Юзеров  | Архивов  | Всего строк 
+--------------------------------------------------------------------
+dns_failed_context_canceled      | 9       | 11       | 85222       
+dns_failed_timeout_or_other      | 592     | 667      | 5080084     
+connection_reset_or_broken_pipe  | 108     | 132      | 7551        
+io_timeout_or_eof                | 506     | 563      | 261561      
+outbound_or_dial_failure         | 145     | 164      | 110290      
+tls_or_reality_handshake         | 81      | 103      | 563407      
+
+=== 6. ТОП-15 ШАБЛОНОВ ОШИБОК FLUTTER ===
+  [ 894621] ErrorType: DioExceptionType.connectionError
+  [ 858656] Error message: The connection errored: Failed host lookup: 'api.pipster.win' This indicates an error which most likely cannot be solved by t
+  [ 209266] Error: SocketException: Failed host lookup: 'api.pipster.win' (OS Error: No address associated with hostname, errno = 7)
+  [ 138369] ErrorType: DioExceptionType.connectionTimeout
+  [ 138369] Error message: The request connection took longer than <IPv6>.<NUM> and it was aborted. To get rid of this exception, try raising the Reques
+  [  27173] ErrorType: DioExceptionType.badResponse
+  [  26232] [Dio Retry]  main  <NUM>-09-16T<IPv6>.<NUM>  [E]  Network Exception
+  [  25501] [Dio Retry]  main  <NUM>-09-08T<IPv6>.<NUM>  [E]  Network Exception
+  [  25234] [Dio Retry]  main  <NUM>-09-09T<IPv6>.<NUM>  [E]  Network Exception
+  [  24924] [Dio Retry]  main  <NUM>-09-15T<IPv6>.<NUM>  [E]  Network Exception
+  [  23690] [Dio Retry]  main  <NUM>-09-10T<IPv6>.<NUM>  [E]  Network Exception
+  [  23563] [Dio Retry]  main  <NUM>-09-18T<IPv6>.<NUM>  [E]  Network Exception
+  [  23527] ErrorType: DioExceptionType.unknown
+  [  23527] Error message: null
+  [  23217] [Dio Retry]  main  <NUM>-09-07T<IPv6>.<NUM>  [E]  Network Exception
+
+=== 7. ТОП-15 ШАБЛОНОВ ОШИБОК XRAY ===
+  [ 208907] [Error] app/dns: UDP:<IPv4> cannot find the pending request
+  [  82541] [Error] proxy/tun: connection was refused
+  [  41728] [Error] app/dns: failed to retrieve response for play.googleapis.com. > Post "https://dns.google/dns-query": io: read/write on closed pipe
+  [  41539] [Error] app/dns: failed to retrieve response for play.googleapis.com. > Post "https://cloudflare-dns.com/dns-query": io: read/write on close
+  [  41311] [Error] app/dns: failed to retrieve response for play.googleapis.com. > Post "https://dns.quad9.net/dns-query": io: read/write on closed pip
+  [  36511] [Error] app/dns: failed to retrieve response for g.whatsapp.net. > Post "https://dns.google/dns-query": io: read/write on closed pipe
+  [  34957] [Error] app/dns: failed to retrieve response for z-m-gateway.facebook.com. > Post "https://dns.google/dns-query": io: read/write on closed p
+  [  34828] [Error] app/dns: failed to retrieve response for g-fallback.whatsapp.net. > Post "https://dns.google/dns-query": io: read/write on closed pi
+  [  34568] [Error] app/dns: failed to retrieve response for z-m-gateway.facebook.com. > Post "https://cloudflare-dns.com/dns-query": io: read/write on 
+  [  34534] [Error] app/dns: failed to retrieve response for g.whatsapp.net. > Post "https://cloudflare-dns.com/dns-query": io: read/write on closed pip
+  [  34333] [Error] app/dns: failed to retrieve response for z-m-gateway.facebook.com. > Post "https://dns.quad9.net/dns-query": io: read/write on close
+  [  33115] [Error] app/dns: failed to retrieve response for g-fallback.whatsapp.net. > Post "https://cloudflare-dns.com/dns-query": io: read/write on c
+  [  33021] [Error] app/dns: failed to retrieve response for g.whatsapp.net. > Post "https://dns.quad9.net/dns-query": io: read/write on closed pipe
+  [  31658] [Error] app/dns: failed to retrieve response for g-fallback.whatsapp.net. > Post "https://dns.quad9.net/dns-query": io: read/write on closed
+  [  31158] [Debug] [<NUM>] proxy: XtlsFilterTls found tls client hello! <NUM>
+
+=== 8. КРОСС-АНАЛИЗ АВТОРОВ ЛОГОВ С БД (DUCKDB) ===
+log_users_total | matched_in_users | paying_users | paying_pct | blocked_users | users_with_401 | blocked_with_401
+787 | 787 | 89 | 11.31 | 0 | 745 | 0

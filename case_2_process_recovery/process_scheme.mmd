@@ -1,0 +1,27 @@
+%%{init: {"theme":"base","flowchart":{"curve":"linear","nodeSpacing":45,"rankSpacing":50},"themeVariables":{"fontSize":"20px","primaryColor":"#ffffff","primaryBorderColor":"#000000","primaryTextColor":"#000000","lineColor":"#000000","edgeLabelBackground":"#ffffff"}}}%%
+flowchart TD
+    S(["Регистрация заявки<br/>1000"]) -->|1000| A["Первичная проверка<br/>1174"]
+    A --> G1{"X"}
+    G1 -->|"отказ: 45"| R(["Заявка отклонена<br/>63"])
+    G1 -->|"принято: 1129"| B["Согласование руководителем<br/>1129"]
+    B --> G2{"X"}
+    G2 -.->|"возврат: 174"| C["Доработка заявки<br/>174"]
+    C -.->|174| A
+    G2 -->|"отказ: 18"| R
+    G2 -->|"отмена: 26"| X(["Заявка отменена<br/>26"])
+    G2 -->|"принято: 911"| D["Проверка бюджета<br/>911"]
+    D --> G3{"X"}
+    G3 -->|"сумма ≥ порога: 209"| E["Дополнительное согласование<br/>209"]
+    G3 -->|"сумма < порога: 702"| F["Исполнение закупки<br/>911"]
+    E -->|209| F
+    F -->|911| Z(["Заявка выполнена<br/>911"])
+
+    classDef gw fill:#fff,stroke:#000,stroke-width:1.5px;
+    classDef ok fill:#d9d9d9,stroke:#000,stroke-width:3px;
+    classDef bad fill:#fff,stroke:#000,stroke-width:1.5px,stroke-dasharray:5 3;
+    class G1,G2,G3 gw
+    class Z ok
+    class R,X bad
+    linkStyle 0,1,2,3,4,5,7,8,9,10,11,12,13,14 stroke:#000,stroke-width:1.5px;
+    linkStyle 6 stroke:#000,stroke-width:1.5px,stroke-dasharray:6 4;
+    linkStyle 5 stroke:#000,stroke-width:1.5px,stroke-dasharray:6 4;

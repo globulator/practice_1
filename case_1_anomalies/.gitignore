@@ -1,0 +1,9 @@
+# Jupyter
+.ipynb_checkpoints/
+
+# Python
+__pycache__/
+*.pyc
+
+# Исходный журнал событий (раскомментируйте, если не публикуете данные вуза)
+# students.csv

@@ -1,0 +1,303 @@
+{
+  "adv_view_history": [
+    "id",
+    "user_id",
+    "created_at"
+  ],
+  "advertising_ids": [
+    "id",
+    "created_at"
+  ],
+  "client_app_config": [
+    "platform",
+    "status"
+  ],
+  "country_disabled_products": [
+    "country_code",
+    "product_id",
+    "created_at"
+  ],
+  "currency_rates": [
+    "country_code",
+    "currency_code",
+    "rate_per_usd",
+    "updated_at"
+  ],
+  "device_code": [
+    "id",
+    "accepted_at",
+    "accepted_by_user_id",
+    "used_at",
+    "device_id",
+    "expires_at",
+    "created_at"
+  ],
+  "devices": [
+    "id",
+    "user_id",
+    "device_identifier",
+    "device_name",
+    "client_type",
+    "os",
+    "last_seen",
+    "in_sub",
+    "brand",
+    "fcm_push_token",
+    "hms_push_token",
+    "push_tokens_updated_at"
+  ],
+  "external_accounts": [
+    "id",
+    "account_id",
+    "service_name",
+    "user_id",
+    "created_at",
+    "raw_info"
+  ],
+  "goose_db_version": [
+    "id",
+    "version_id",
+    "is_applied",
+    "tstamp"
+  ],
+  "locale": [
+    "key",
+    "value"
+  ],
+  "locations": [
+    "id",
+    "name",
+    "location",
+    "icon_url",
+    "country_code",
+    "beta"
+  ],
+  "metric_values": [
+    "id",
+    "metric_name",
+    "value",
+    "source",
+    "status",
+    "error_message",
+    "started_at",
+    "ended_at",
+    "created_at"
+  ],
+  "mobile_version": [
+    "id",
+    "version",
+    "platform",
+    "created_at",
+    "global_settings",
+    "ru_settings"
+  ],
+  "nodes": [
+    "id",
+    "remna_node_id",
+    "location_id",
+    "free_pool",
+    "auto_select",
+    "created_at",
+    "ip",
+    "category_id"
+  ],
+  "orders": [
+    "id",
+    "user_id",
+    "product_id",
+    "amount",
+    "status",
+    "created_at",
+    "updated_at",
+    "pre_payment",
+    "trial",
+    "period_id",
+    "provider_id"
+  ],
+  "payment_categories": [
+    "id",
+    "name",
+    "short_description",
+    "info",
+    "image_url",
+    "is_active",
+    "created_at",
+    "index"
+  ],
+  "payment_providers": [
+    "id",
+    "name",
+    "base_currency",
+    "description",
+    "created_at",
+    "provider_type",
+    "is_active",
+    "category_id",
+    "weight",
+    "settings",
+    "updated_at",
+    "redirect_url_template"
+  ],
+  "product": [
+    "id",
+    "name",
+    "gradient_color",
+    "limit_id",
+    "image_url",
+    "tap_url",
+    "created_at",
+    "amount",
+    "currency"
+  ],
+  "product_period_discounts": [
+    "id",
+    "product_id",
+    "period_id",
+    "discount_percent"
+  ],
+  "product_periods": [
+    "id",
+    "name",
+    "duration_months"
+  ],
+  "product_trial": [
+    "id",
+    "product_id",
+    "amount",
+    "currency",
+    "duration",
+    "enabled",
+    "duration_days"
+  ],
+  "proxy_user_connection_logs": [
+    "id",
+    "user_id",
+    "node_id",
+    "subscribe_id",
+    "created_at"
+  ],
+  "referral_code_used": [
+    "id",
+    "referal_user_id",
+    "referer_user_id",
+    "created_at"
+  ],
+  "referral_config": [
+    "id",
+    "name",
+    "percentage"
+  ],
+  "referral_history": [
+    "id",
+    "referrer_id",
+    "referal_id",
+    "transaction_id",
+    "accrual",
+    "percentage",
+    "created_at"
+  ],
+  "save_location": [
+    "id",
+    "user_id",
+    "location_id",
+    "session_id"
+  ],
+  "saved_payment_methods": [
+    "id",
+    "user_id",
+    "payment_method_id",
+    "disabled_at",
+    "created_at",
+    "updated_at",
+    "card_info",
+    "provider_id"
+  ],
+  "server_categories": [
+    "id",
+    "name",
+    "icon_url",
+    "priority",
+    "enabled"
+  ],
+  "sessions": [
+    "id",
+    "user_id",
+    "device_id",
+    "created_at",
+    "last_accessed_at",
+    "revoked_at",
+    "ip_address",
+    "user_agent",
+    "expired_at"
+  ],
+  "subscribe": [
+    "id",
+    "user_id",
+    "product_id",
+    "expired_time",
+    "created_at",
+    "order_id",
+    "disabled_at",
+    "next_product_id",
+    "pre_payment",
+    "pre_payment_notification",
+    "next_period_id"
+  ],
+  "task_history": [
+    "id",
+    "name",
+    "stage_msg",
+    "error_msg",
+    "created_at"
+  ],
+  "transactions": [
+    "id",
+    "order_id",
+    "amount",
+    "payment_link",
+    "status",
+    "raw_response_payment",
+    "created_at",
+    "updated_at"
+  ],
+  "user_blocks": [
+    "id",
+    "user_id",
+    "block_start",
+    "block_end",
+    "block_reason",
+    "type"
+  ],
+  "user_connection_logs": [
+    "id",
+    "user_id",
+    "node_id",
+    "subscribe_id",
+    "created_at"
+  ],
+  "users": [
+    "id",
+    "name",
+    "email",
+    "password",
+    "is_verified",
+    "created_at",
+    "updated_at",
+    "deleted_at",
+    "logout_at",
+    "trial_used_at",
+    "remna_id",
+    "remna_short_id",
+    "referrer_user_id",
+    "referal_balance",
+    "role",
+    "referral_config_id",
+    "dashamail_id",
+    "segment_id",
+    "ga4_client_id",
+    "is_was_guest",
+    "beta_tester",
+    "appmetrica_device_id",
+    "appmetrica_profile_id"
+  ]
+}

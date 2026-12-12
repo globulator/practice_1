@@ -1,0 +1,23 @@
+# === Правила из предыдущего .gitignore ===
+.venv/
+.DS_Store
+.idea/
+.vscode/
+
+# === Общие правила для всей практики ===
+venv/
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+Thumbs.db
+
+# === Кейс 3: исключаем сырые дампы БД и архивы логов (~9.5 ГБ) ===
+case_3_hypotheses/task/archive/
+case_3_hypotheses/task/logs/
+process_scheme_graphviz.*
+
+.venv/
+__pycache__/
+.ipynb_checkpoints/
+.env
+*.docx
